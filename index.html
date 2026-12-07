@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Lanka Srividya — Full Stack Developer, Cloud Enthusiast & IoT Innovator. Turning Ideas Into Code — One Project at a Time." />
-  <meta name="keywords" content="Lanka Srividya, Full Stack Developer, IoT, Cloud, Portfolio, ReactJS, NodeJS, Python" />
+  <meta name="description" content="Lanka Srividya — Software Developer, B.Tech CSE (DevOps) at KL University. Building scalable applications, microservices architectures, AI-powered solutions, and cloud-native systems." />
+  <meta name="keywords" content="Lanka Srividya, Software Developer, DevOps, KL University, Full Stack Developer, Java, Spring Boot, Python, Generative AI, AWS, Docker, Kubernetes, Portfolio" />
   <meta name="author" content="Lanka Srividya" />
-  <meta property="og:title" content="Lanka Srividya | Portfolio" />
-  <meta property="og:description" content="Turning Ideas Into Code — One Project at a Time" />
+  <meta property="og:title" content="Lanka Srividya | Software Developer Portfolio" />
+  <meta property="og:description" content="Software Developer & B.Tech CSE (DevOps) student at KL University building scalable applications, AI solutions, and cloud-native architectures." />
   <meta property="og:type" content="website" />
-  <title>Lanka Srividya | Portfolio</title>
+  <title>Lanka Srividya | Software Developer Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -21,13 +21,16 @@
   <header class="navbar" id="navbar">
     <div class="nav-container">
       <a href="#home" class="nav-logo">Lanka<span>.</span></a>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
         <span></span><span></span><span></span>
       </button>
-      <nav class="nav-links" id="navLinks">
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active">Home</a>
         <a href="#about" class="nav-link">About</a>
         <a href="#skills" class="nav-link">Skills</a>
         <a href="#projects" class="nav-link">Projects</a>
+        <a href="#hackathons" class="nav-link">Hackathons</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
         <a href="#contact" class="nav-link">Contact</a>
       </nav>
     </div>
@@ -40,13 +43,13 @@
       <p class="hero-greeting">Hello, I'm</p>
       <h1 class="hero-name">Lanka Srividya</h1>
       <p class="hero-role">
-        <span class="role-tag">Full Stack Developer</span>
+        <span class="role-tag">Software Developer</span>
         <span class="role-sep">·</span>
-        <span class="role-tag">Cloud Enthusiast</span>
+        <span class="role-tag">B.Tech CSE (DevOps)</span>
         <span class="role-sep">·</span>
-        <span class="role-tag">IoT Innovator</span>
+        <span class="role-tag">Cloud &amp; AI Builder</span>
       </p>
-      <p class="hero-tagline">"Turning Ideas Into Code — One Project at a Time"</p>
+      <p class="hero-tagline">B.Tech – Computer Science and Engineering (DevOps) at KL University · CGPA 9.69/10</p>
       <div class="hero-cta">
         <a href="#projects" class="btn btn-primary">View My Work</a>
         <a href="#contact" class="btn btn-outline">Get In Touch</a>
@@ -65,36 +68,65 @@
         <span class="section-label">Who I Am</span>
         <h2 class="section-title">About Me</h2>
       </div>
+
       <div class="about-card fade-in">
         <div class="about-avatar" aria-hidden="true">
           <div class="avatar-ring"></div>
           <div class="avatar-initials">LS</div>
         </div>
         <div class="about-text">
+          <div class="about-meta-pills">
+            <span class="meta-pill">🎓 B.Tech – Computer Science and Engineering</span>
+            <span class="meta-pill">⚙️ Specialization: DevOps</span>
+            <span class="meta-pill">🏛️ KL University</span>
+            <span class="meta-pill">📊 CGPA: 9.69/10</span>
+          </div>
+
           <p class="about-intro">
-            Hi, I'm <strong>Lanka Srividya</strong>, a passionate Computer Science engineer with
-            hands-on experience in full-stack development, cloud technologies, and IoT innovations.
+            I'm <strong>Lanka Srividya</strong>, a <strong>Software Developer</strong> and B.Tech Computer Science and Engineering student specializing in <strong>DevOps</strong> at <strong>KL University</strong>, maintaining a CGPA of <strong>9.69</strong>.
           </p>
           <p class="about-body">
-            I love building meaningful digital solutions that solve real-world problems with
-            clean code and creative thinking. Whether it's architecting scalable web applications,
-            exploring cloud infrastructures, or prototyping smart IoT systems — I bring curiosity
-            and precision to every project I touch.
+            I enjoy building scalable applications, designing microservices architectures, developing AI-powered solutions, and implementing cloud-based applications.
           </p>
-          <div class="about-highlights">
-            <div class="highlight-item">
-              <span class="highlight-icon">🎓</span>
-              <span>Computer Science Engineer</span>
+          <p class="about-body">
+            My technical interests include Full Stack Development, Java, Spring Boot, Python, Generative AI, Machine Learning, Cloud Computing, AWS, Docker, Kubernetes, and CI/CD automation.
+          </p>
+          <p class="about-body">
+            Through hands-on experience in software development, hackathons, and real-world projects, I have worked on renewable energy trading platforms, AI-powered insurance systems, cloud security solutions, and machine learning applications. I am passionate about solving challenging problems, learning emerging technologies, and building impactful software products.
+          </p>
+
+          <div class="career-goal">
+            <div class="career-goal-header">
+              <span class="goal-icon" aria-hidden="true">🎯</span>
+              <span class="goal-title">Career Goal</span>
             </div>
-            <div class="highlight-item">
-              <span class="highlight-icon">💡</span>
-              <span>Problem Solver &amp; Tech Enthusiast</span>
-            </div>
-            <div class="highlight-item">
-              <span class="highlight-icon">🏆</span>
-              <span>IoT Expo &amp; Ideathon Achiever</span>
-            </div>
+            <p class="career-goal-text">
+              "Aspiring Software Developer focused on building scalable applications, developing cloud-native solutions, and applying strong software engineering fundamentals to solve real-world problems."
+            </p>
           </div>
+        </div>
+      </div>
+
+      <div class="stats-grid fade-in">
+        <div class="stat-card">
+          <div class="stat-icon" aria-hidden="true">🎓</div>
+          <div class="stat-value">9.69</div>
+          <div class="stat-label">CGPA</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon" aria-hidden="true">🏛️</div>
+          <div class="stat-value">KL Univ.</div>
+          <div class="stat-label">University</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon" aria-hidden="true">💻</div>
+          <div class="stat-value">Software Developer</div>
+          <div class="stat-label">Professional Role</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon" aria-hidden="true">⚙️</div>
+          <div class="stat-value">DevOps</div>
+          <div class="stat-label">Specialization</div>
         </div>
       </div>
     </div>
@@ -109,54 +141,107 @@
       </div>
       <div class="skills-grid fade-in">
 
-        <!-- Languages -->
+        <!-- 1. Programming Languages -->
         <div class="skill-category">
           <h3 class="category-title">
-            <span class="cat-icon">💻</span> Languages
+            <span class="cat-icon" aria-hidden="true">💻</span> Programming Languages
           </h3>
           <div class="skill-cards">
-            <div class="skill-card"><span class="skill-icon">☕</span><span>Java</span></div>
-            <div class="skill-card"><span class="skill-icon">©</span><span>C</span></div>
             <div class="skill-card"><span class="skill-icon">🐍</span><span>Python</span></div>
+            <div class="skill-card"><span class="skill-icon">☕</span><span>Java</span></div>
+            <div class="skill-card"><span class="skill-icon">©️</span><span>C</span></div>
             <div class="skill-card"><span class="skill-icon">⚡</span><span>JavaScript</span></div>
-            <div class="skill-card"><span class="skill-icon">🌐</span><span>HTML/CSS</span></div>
           </div>
         </div>
 
-        <!-- Frameworks -->
+        <!-- 2. AI & Generative AI (Highlighted) -->
+        <div class="skill-category skill-category-featured">
+          <div class="category-header-row">
+            <h3 class="category-title">
+              <span class="cat-icon" aria-hidden="true">🧠</span> AI &amp; Generative AI
+            </h3>
+            <span class="focus-badge">Core Focus</span>
+          </div>
+          <div class="skill-cards">
+            <div class="skill-card"><span class="skill-icon">🤖</span><span>LLMs</span></div>
+            <div class="skill-card"><span class="skill-icon">🕵️</span><span>AI Agents</span></div>
+            <div class="skill-card"><span class="skill-icon">📚</span><span>RAG</span></div>
+            <div class="skill-card"><span class="skill-icon">✍️</span><span>Prompt Engineering</span></div>
+            <div class="skill-card"><span class="skill-icon">🛠️</span><span>Tool Calling</span></div>
+            <div class="skill-card"><span class="skill-icon">🔢</span><span>Embeddings</span></div>
+            <div class="skill-card"><span class="skill-icon">🔎</span><span>Semantic Search</span></div>
+          </div>
+        </div>
+
+        <!-- 3. Backend Development -->
         <div class="skill-category">
           <h3 class="category-title">
-            <span class="cat-icon">⚙️</span> Frameworks
+            <span class="cat-icon" aria-hidden="true">⚙️</span> Backend Development
           </h3>
           <div class="skill-cards">
-            <div class="skill-card"><span class="skill-icon">⚛️</span><span>ReactJS</span></div>
-            <div class="skill-card"><span class="skill-icon">🟢</span><span>NodeJS</span></div>
-            <div class="skill-card"><span class="skill-icon">🅱️</span><span>Bootstrap</span></div>
+            <div class="skill-card"><span class="skill-icon">🐍</span><span>Python</span></div>
+            <div class="skill-card"><span class="skill-icon">🟢</span><span>Node.js</span></div>
+            <div class="skill-card"><span class="skill-icon">🚂</span><span>Express.js</span></div>
+            <div class="skill-card"><span class="skill-icon">🍃</span><span>Spring Boot</span></div>
+            <div class="skill-card"><span class="skill-icon">🔗</span><span>REST APIs</span></div>
           </div>
         </div>
 
-        <!-- Cloud & Databases -->
+        <!-- 4. Databases -->
         <div class="skill-category">
           <h3 class="category-title">
-            <span class="cat-icon">☁️</span> Cloud &amp; Databases
+            <span class="cat-icon" aria-hidden="true">🗄️</span> Databases
           </h3>
           <div class="skill-cards">
             <div class="skill-card"><span class="skill-icon">🐬</span><span>MySQL</span></div>
             <div class="skill-card"><span class="skill-icon">🍃</span><span>MongoDB</span></div>
-            <div class="skill-card"><span class="skill-icon">☁️</span><span>AWS Cloud</span></div>
+            <div class="skill-card"><span class="skill-icon">📑</span><span>SQL</span></div>
+            <div class="skill-card"><span class="skill-icon">📐</span><span>Database Schema Design</span></div>
           </div>
         </div>
 
-        <!-- Tools -->
+        <!-- 5. Web Development -->
         <div class="skill-category">
           <h3 class="category-title">
-            <span class="cat-icon">🛠️</span> Tools
+            <span class="cat-icon" aria-hidden="true">🌐</span> Web Development
           </h3>
           <div class="skill-cards">
-            <div class="skill-card"><span class="skill-icon">🎨</span><span>Figma</span></div>
-            <div class="skill-card"><span class="skill-icon">🐙</span><span>GitHub</span></div>
+            <div class="skill-card"><span class="skill-icon">⚛️</span><span>React.js</span></div>
+            <div class="skill-card"><span class="skill-icon">📄</span><span>HTML</span></div>
+            <div class="skill-card"><span class="skill-icon">🎨</span><span>CSS</span></div>
+            <div class="skill-card"><span class="skill-icon">⚡</span><span>JavaScript</span></div>
+          </div>
+        </div>
+
+        <!-- 6. Cloud & DevOps (Highlighted) -->
+        <div class="skill-category skill-category-featured">
+          <div class="category-header-row">
+            <h3 class="category-title">
+              <span class="cat-icon" aria-hidden="true">☁️</span> Cloud &amp; DevOps
+            </h3>
+            <span class="focus-badge">Core Focus</span>
+          </div>
+          <div class="skill-cards">
+            <div class="skill-card"><span class="skill-icon">☁️</span><span>AWS</span></div>
+            <div class="skill-card"><span class="skill-icon">🐳</span><span>Docker</span></div>
             <div class="skill-card"><span class="skill-icon">🔧</span><span>Git</span></div>
-            <div class="skill-card"><span class="skill-icon">📊</span><span>PowerBI</span></div>
+            <div class="skill-card"><span class="skill-icon">🐙</span><span>GitHub</span></div>
+            <div class="skill-card"><span class="skill-icon">🔁</span><span>CI/CD</span></div>
+            <div class="skill-card"><span class="skill-icon">☸️</span><span>Kubernetes</span></div>
+            <div class="skill-card"><span class="skill-icon">📋</span><span>Jira</span></div>
+          </div>
+        </div>
+
+        <!-- 7. Core Computer Science -->
+        <div class="skill-category skill-category-wide">
+          <h3 class="category-title">
+            <span class="cat-icon" aria-hidden="true">🧩</span> Core Computer Science
+          </h3>
+          <div class="skill-cards">
+            <div class="skill-card"><span class="skill-icon">🌳</span><span>Data Structures &amp; Algorithms</span></div>
+            <div class="skill-card"><span class="skill-icon">🧱</span><span>OOP</span></div>
+            <div class="skill-card"><span class="skill-icon">🖥️</span><span>Operating Systems</span></div>
+            <div class="skill-card"><span class="skill-icon">⏱️</span><span>Algorithm Analysis</span></div>
           </div>
         </div>
 
@@ -171,13 +256,244 @@
         <span class="section-label">What I've Built</span>
         <h2 class="section-title">Projects</h2>
       </div>
+
       <div class="projects-grid fade-in">
 
-        <!-- Project 1 -->
+        <!-- Project 1: ProsumeX -->
+        <article class="project-card project-featured">
+          <div class="project-card-inner">
+            <div class="project-top">
+              <div class="project-icon" aria-hidden="true">⚡</div>
+              <span class="project-badge-pill">Microservices · Cloud</span>
+            </div>
+            <h3 class="project-title">ProsumeX – P2P Renewable Energy Trading Platform</h3>
+            <div class="project-desc-wrap">
+              <ul class="project-bullets">
+                <li>Built a 6-service Spring Boot microservices backend using Spring Cloud Gateway, Netflix Eureka, Resilience4j, and four PostgreSQL databases.</li>
+                <li>Implemented HS384 JWT authentication, email OTP verification, BCrypt password hashing, and role-based access control.</li>
+              </ul>
+              <ul class="project-bullets project-bullets-extra" hidden>
+                <li>Developed energy trading, order matching, automated settlement, and SHA-256 hash-chain ledger.</li>
+                <li>Added seven JUnit test suites and deployed using Docker Compose on AWS EC2.</li>
+              </ul>
+              <button type="button" class="read-more-btn" aria-expanded="false">Read more</button>
+            </div>
+            <div class="project-tags">
+              <span class="tag">Java 21</span>
+              <span class="tag">Spring Boot</span>
+              <span class="tag">Spring Cloud Gateway</span>
+              <span class="tag">Netflix Eureka</span>
+              <span class="tag">Resilience4j</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">JWT</span>
+              <span class="tag">Docker</span>
+              <span class="tag">AWS EC2</span>
+              <span class="tag">JUnit</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/srividya-2007/soa_review" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                GitHub
+              </a>
+              <a href="https://soa-review.vercel.app" target="_blank" rel="noopener noreferrer" class="project-link-btn project-link-demo">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: GigShield -->
+        <article class="project-card project-featured">
+          <div class="project-card-inner">
+            <div class="project-top">
+              <div class="project-icon" aria-hidden="true">🛡️</div>
+              <span class="project-badge-pill">AI · InsurTech</span>
+            </div>
+            <h3 class="project-title">GigShield – AI-Powered Parametric Income Protection</h3>
+            <div class="project-desc-wrap">
+              <ul class="project-bullets">
+                <li>Developed a full-stack parametric insurance platform to protect gig workers from income loss caused by weather disruptions.</li>
+                <li>Implemented AI-based risk scoring, fraud classification, anomaly detection, and weather-based disruption monitoring.</li>
+              </ul>
+              <ul class="project-bullets project-bullets-extra" hidden>
+                <li>Built automated claim processing with GPS validation, JWT authentication, OTP verification, and simulated UPI payouts.</li>
+                <li>Developed worker and admin dashboards for policy management, claims monitoring, and analytics.</li>
+              </ul>
+              <button type="button" class="read-more-btn" aria-expanded="false">Read more</button>
+            </div>
+            <div class="project-tags">
+              <span class="tag">React</span>
+              <span class="tag">Vite</span>
+              <span class="tag">Tailwind CSS</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Express.js</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">JWT</span>
+              <span class="tag">XGBoost</span>
+              <span class="tag">LightGBM</span>
+              <span class="tag">Docker</span>
+              <span class="tag">Razorpay</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/srividya-2007/Guidewire_Project" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                GitHub
+              </a>
+              <a href="https://gig-shield-ten.vercel.app" target="_blank" rel="noopener noreferrer" class="project-link-btn project-link-demo">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: AWS WAF -->
         <article class="project-card">
           <div class="project-card-inner">
             <div class="project-top">
-              <div class="project-icon">🎓</div>
+              <div class="project-icon" aria-hidden="true">🔒</div>
+              <span class="project-badge-pill">Cloud Security · AWS</span>
+            </div>
+            <h3 class="project-title">AWS WAF – Cloud-Based Web Application Security</h3>
+            <div class="project-desc-wrap">
+              <ul class="project-bullets">
+                <li>Developed a React-based security monitoring dashboard deployed on Vercel and integrated with AWS backend services.</li>
+                <li>Implemented AWS WAFv2 protection with SQL injection detection, malicious bot filtering, and IP-based rate limiting.</li>
+              </ul>
+              <ul class="project-bullets project-bullets-extra" hidden>
+                <li>Automated infrastructure provisioning using Terraform, including Lambda, API Gateway, CloudFront, and WAF Web ACL.</li>
+                <li>Built a live WAF testing module to simulate SQL injection, bot traffic, and request bursts, validating HTTP 403 blocking responses.</li>
+              </ul>
+              <button type="button" class="read-more-btn" aria-expanded="false">Read more</button>
+            </div>
+            <div class="project-tags">
+              <span class="tag">AWS WAFv2</span>
+              <span class="tag">AWS Lambda</span>
+              <span class="tag">API Gateway</span>
+              <span class="tag">CloudFront</span>
+              <span class="tag">Terraform</span>
+              <span class="tag">React</span>
+              <span class="tag">Vite</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Vercel</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4: News Article Clustering -->
+        <article class="project-card">
+          <div class="project-card-inner">
+            <div class="project-top">
+              <div class="project-icon" aria-hidden="true">📰</div>
+              <span class="project-badge-pill">Machine Learning · NLP</span>
+            </div>
+            <h3 class="project-title">News Article Clustering – Unsupervised Machine Learning</h3>
+            <div class="project-desc-wrap">
+              <ul class="project-bullets">
+                <li>Developed an unsupervised machine learning pipeline to group 4,000 AG News articles into four content-based clusters using K-Means.</li>
+                <li>Applied text preprocessing, TF-IDF vectorization, and cosine similarity to identify relationships between news articles.</li>
+              </ul>
+              <ul class="project-bullets project-bullets-extra" hidden>
+                <li>Used TruncatedSVD for cluster visualization and extracted important keywords and representative articles.</li>
+                <li>Evaluated clustering performance using Adjusted Rand Index (ARI), Normalized Mutual Information (NMI), and category comparison heatmaps.</li>
+              </ul>
+              <button type="button" class="read-more-btn" aria-expanded="false">Read more</button>
+            </div>
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">Pandas</span>
+              <span class="tag">NumPy</span>
+              <span class="tag">Scikit-learn</span>
+              <span class="tag">Matplotlib</span>
+              <span class="tag">Seaborn</span>
+              <span class="tag">TF-IDF</span>
+              <span class="tag">K-Means</span>
+              <span class="tag">TruncatedSVD</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 5: Multi-Agent Research & Intelligence Assistant -->
+        <article class="project-card">
+          <div class="project-card-inner">
+            <div class="project-top">
+              <div class="project-icon" aria-hidden="true">🧠</div>
+              <span class="project-badge-pill">Agentic AI · RAG</span>
+            </div>
+            <h3 class="project-title">Multi-Agent Research &amp; Intelligence Assistant</h3>
+            <div class="project-desc-wrap">
+              <ul class="project-bullets">
+                <li>Developed an AI research assistant using specialized agents for information gathering, document analysis, and report generation.</li>
+                <li>Implemented a RAG pipeline using vector embeddings and semantic search for context-aware information retrieval.</li>
+              </ul>
+              <ul class="project-bullets project-bullets-extra" hidden>
+                <li>Built LangGraph workflows with tool calling and conversational memory to coordinate agents and generate responses.</li>
+                <li>Designed FastAPI services with PostgreSQL and ChromaDB for document indexing, retrieval, and report generation.</li>
+              </ul>
+              <button type="button" class="read-more-btn" aria-expanded="false">Read more</button>
+            </div>
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">LangGraph</span>
+              <span class="tag">LLMs</span>
+              <span class="tag">RAG</span>
+              <span class="tag">React</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">ChromaDB</span>
+              <span class="tag">Docker</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Retained Existing Project: Human Following Robot -->
+        <article class="project-card">
+          <div class="project-card-inner">
+            <div class="project-top">
+              <div class="project-icon" aria-hidden="true">🦾</div>
+              <span class="achievement-badge">🏅 IOT Expo Certificate</span>
+            </div>
+            <h3 class="project-title">Human Following Robot</h3>
+            <p class="project-desc">
+              Built a human-following robot using computer vision with real-time detection and
+              tracking via OpenCV. Integrated sensor-based navigation for obstacle avoidance
+              in dynamic environments.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">OpenCV</span>
+              <span class="tag">IoT</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Retained Existing Project: Emergency Push Button In Transport -->
+        <article class="project-card">
+          <div class="project-card-inner">
+            <div class="project-top">
+              <div class="project-icon" aria-hidden="true">🚨</div>
+              <span class="achievement-badge">🏅 DTI Expo · Ideathon</span>
+            </div>
+            <h3 class="project-title">Emergency Push Button In Transport</h3>
+            <p class="project-desc">
+              Designed an emergency push-button system for public transport to enhance passenger
+              safety. Integrated hardware with microcontrollers to trigger instant alerts to
+              driver and control center.
+            </p>
+            <div class="project-tags">
+              <span class="tag">IoT</span>
+              <span class="tag">Microcontrollers</span>
+              <span class="tag">Hardware Integration</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Retained Existing Project: Student Portfolio -->
+        <article class="project-card">
+          <div class="project-card-inner">
+            <div class="project-top">
+              <div class="project-icon" aria-hidden="true">🎓</div>
               <span class="project-period">Sept 2019 – Mar 2021</span>
             </div>
             <h3 class="project-title">Student Portfolio</h3>
@@ -195,11 +511,11 @@
           </div>
         </article>
 
-        <!-- Project 2 -->
+        <!-- Retained Existing Project: Election Monitoring System -->
         <article class="project-card">
           <div class="project-card-inner">
             <div class="project-top">
-              <div class="project-icon">🗳️</div>
+              <div class="project-icon" aria-hidden="true">🗳️</div>
               <span class="project-period">Sept 2019 – May 2020</span>
             </div>
             <h3 class="project-title">Election Monitoring System</h3>
@@ -216,11 +532,11 @@
           </div>
         </article>
 
-        <!-- Project 3 -->
+        <!-- Retained Existing Project: Robo Maze -->
         <article class="project-card">
           <div class="project-card-inner">
             <div class="project-top">
-              <div class="project-icon">🤖</div>
+              <div class="project-icon" aria-hidden="true">🤖</div>
               <span class="project-period">Sept 2019 – Mar 2021</span>
             </div>
             <h3 class="project-title">Robo Maze</h3>
@@ -234,45 +550,122 @@
           </div>
         </article>
 
-        <!-- Project 4 -->
-        <article class="project-card project-featured">
-          <div class="project-card-inner">
-            <div class="project-top">
-              <div class="project-icon">🦾</div>
-              <span class="achievement-badge">🏅 IOT Expo Certificate</span>
-            </div>
-            <h3 class="project-title">Human Following Robot</h3>
-            <p class="project-desc">
-              Built a human-following robot using computer vision with real-time detection and
-              tracking via OpenCV. Integrated sensor-based navigation for obstacle avoidance
-              in dynamic environments.
-            </p>
-            <div class="project-tags">
-              <span class="tag">Python</span>
-              <span class="tag">OpenCV</span>
-              <span class="tag">IoT</span>
-            </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== HACKATHONS & TECHNICAL EVENTS ========== -->
+  <section class="section hackathons-section" id="hackathons">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Events &amp; Experience</span>
+        <h2 class="section-title">Hackathons &amp; Technical Events</h2>
+      </div>
+
+      <div class="events-grid fade-in">
+
+        <!-- Event 1 -->
+        <article class="event-card">
+          <div class="event-top">
+            <div class="event-icon" aria-hidden="true">🚀</div>
+            <span class="event-type-badge">Hackathon · 2026</span>
+          </div>
+          <h3 class="event-title">Guidewire DEVTrails Hackathon – 2026</h3>
+          <ul class="event-points">
+            <li>Participated in Guidewire DEVTrails.</li>
+            <li>Developed GigShield, an AI-powered parametric insurance platform for gig workers.</li>
+            <li>Worked on dynamic weekly premium pricing, automated claims, fraud detection, predictive risk modeling, and weather-based disruption monitoring.</li>
+          </ul>
+          <div class="event-footer">
+            <a href="https://github.com/srividya-2007/Guidewire_Project" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              GitHub
+            </a>
           </div>
         </article>
 
-        <!-- Project 5 -->
-        <article class="project-card project-featured">
-          <div class="project-card-inner">
-            <div class="project-top">
-              <div class="project-icon">🚨</div>
-              <span class="achievement-badge">🏅 DTI Expo · Ideathon</span>
-            </div>
-            <h3 class="project-title">Emergency Push Button In Transport</h3>
-            <p class="project-desc">
-              Designed an emergency push-button system for public transport to enhance passenger
-              safety. Integrated hardware with microcontrollers to trigger instant alerts to
-              driver and control center.
-            </p>
-            <div class="project-tags">
-              <span class="tag">IoT</span>
-              <span class="tag">Microcontrollers</span>
-              <span class="tag">Hardware Integration</span>
-            </div>
+        <!-- Event 2 -->
+        <article class="event-card">
+          <div class="event-top">
+            <div class="event-icon" aria-hidden="true">💻</div>
+            <span class="event-type-badge">Hackathon · Participation</span>
+          </div>
+          <h3 class="event-title">KL University Front-End Development Hackathon</h3>
+          <ul class="event-points">
+            <li>Participated in the KL University Front-End Development Hackathon.</li>
+            <li>Demonstrated front-end engineering skills and collaborative problem-solving during the technical event.</li>
+          </ul>
+        </article>
+
+        <!-- Event 3 -->
+        <article class="event-card">
+          <div class="event-top">
+            <div class="event-icon" aria-hidden="true">🚨</div>
+            <span class="achievement-badge">🏅 DTI Expo · Ideathon</span>
+          </div>
+          <h3 class="event-title">DTI Expo – Ideathon</h3>
+          <ul class="event-points">
+            <li>Presented an Emergency Transport Button prototype.</li>
+            <li>Focused on improving passenger safety through an emergency alert system.</li>
+          </ul>
+        </article>
+
+        <!-- Event 4 -->
+        <article class="event-card event-card-internship">
+          <div class="event-top">
+            <div class="event-icon" aria-hidden="true">☁️</div>
+            <span class="event-type-badge event-type-internship">Technical Internship</span>
+          </div>
+          <h3 class="event-title">AICTE EduSkills – Google Cloud Generative AI Virtual Internship</h3>
+          <ul class="event-points">
+            <li>Successfully completed an 8-week Google Cloud Generative AI Virtual Internship through AICTE EduSkills.</li>
+            <li>Explored Generative AI concepts and cloud-based workflows on Google Cloud.</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CERTIFICATIONS ========== -->
+  <section class="section certifications-section" id="certifications">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Credentials</span>
+        <h2 class="section-title">Certifications</h2>
+      </div>
+
+      <div class="certifications-grid fade-in">
+
+        <article class="cert-card">
+          <div class="cert-icon" aria-hidden="true">🤖</div>
+          <div class="cert-info">
+            <h3 class="cert-title">GitHub Copilot Certification – 2025</h3>
+            <p class="cert-meta">GitHub · 2025</p>
+          </div>
+        </article>
+
+        <article class="cert-card">
+          <div class="cert-icon" aria-hidden="true">🌐</div>
+          <div class="cert-info">
+            <h3 class="cert-title">Linguaskill Certification – CEFR B2, Cambridge University</h3>
+            <p class="cert-meta">Cambridge University · CEFR B2</p>
+          </div>
+        </article>
+
+        <article class="cert-card">
+          <div class="cert-icon" aria-hidden="true">☁️</div>
+          <div class="cert-info">
+            <h3 class="cert-title">AWS Cloud Practitioner – 2026</h3>
+            <p class="cert-meta">Amazon Web Services · 2026</p>
+          </div>
+        </article>
+
+        <article class="cert-card">
+          <div class="cert-icon" aria-hidden="true">🛡️</div>
+          <div class="cert-info">
+            <h3 class="cert-title">AWS Cloud Associate – 2026</h3>
+            <p class="cert-meta">Amazon Web Services · 2026</p>
           </div>
         </article>
 
@@ -290,26 +683,26 @@
     <div class="container">
       <div class="footer-content fade-in">
         <h2 class="footer-title">Let's Connect</h2>
-        <p class="footer-subtitle">Open to opportunities, collaborations, and interesting conversations.</p>
+        <p class="footer-subtitle">Open to Software Development, Cloud &amp; DevOps, and AI engineering opportunities.</p>
         <a href="mailto:2400030154cse1@gmail.com" class="footer-email">2400030154cse1@gmail.com</a>
 
         <div class="social-links">
           <a href="https://github.com/srividya-2007" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
             GitHub
           </a>
           <a href="https://www.linkedin.com/in/srividya-lanka-706b00366" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
             LinkedIn
           </a>
           <a href="mailto:2400030154cse1@gmail.com" class="social-link" aria-label="Email">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
             Email
           </a>
         </div>
       </div>
       <div class="footer-bottom">
-        <p>© 2025 Lanka Srividya. All Rights Reserved.</p>
+        <p>© 2026 Lanka Srividya. All Rights Reserved.</p>
         <p class="footer-made">Crafted with ❤️ and clean code</p>
       </div>
     </div>

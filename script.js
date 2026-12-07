@@ -24,13 +24,21 @@
 
   /* ---- 2. Active nav link highlight ---- */
   function updateActiveLink() {
-    let current = '';
-    sections.forEach(section => {
-      const top = section.offsetTop - 100;
-      if (window.scrollY >= top) {
-        current = section.getAttribute('id');
-      }
-    });
+    let current = 'home';
+    const nearBottom =
+      window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 10;
+
+    if (nearBottom && sections.length) {
+      current = sections[sections.length - 1].getAttribute('id');
+    } else {
+      sections.forEach(section => {
+        const top = section.offsetTop - 120;
+        if (window.scrollY >= top) {
+          current = section.getAttribute('id');
+        }
+      });
+    }
+
     navItems.forEach(link => {
       link.classList.remove('active');
       if (link.getAttribute('href') === `#${current}`) {
@@ -42,7 +50,7 @@
   /* ---- 3. Scroll-triggered fade-in ---- */
   const fadeObserver = new IntersectionObserver(
     (entries) => {
-      entries.forEach((entry, i) => {
+      entries.forEach((entry) => {
         if (entry.isIntersecting) {
           // Stagger sibling cards slightly
           const delay = entry.target.closest('.projects-grid, .skills-grid')
@@ -55,7 +63,7 @@
         }
       });
     },
-    { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+    { threshold: 0.05, rootMargin: '0px 0px -20px 0px' }
   );
   fadeEls.forEach(el => fadeObserver.observe(el));
 
@@ -129,5 +137,19 @@
     { threshold: 0.2 }
   );
   document.querySelectorAll('.skill-category').forEach(cat => skillObserver.observe(cat));
+
+  /* ---- 9. Project card Read More toggle ---- */
+  document.querySelectorAll('.read-more-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const wrap = btn.closest('.project-desc-wrap');
+      const extra = wrap ? wrap.querySelector('.project-bullets-extra') : null;
+      if (!extra) return;
+
+      const isExpanded = btn.getAttribute('aria-expanded') === 'true';
+      extra.hidden = isExpanded;
+      btn.setAttribute('aria-expanded', String(!isExpanded));
+      btn.textContent = isExpanded ? 'Read more' : 'Show less';
+    });
+  });
 
 })();
